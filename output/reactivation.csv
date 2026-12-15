@@ -1,0 +1,45 @@
+lead_id,first_name,last_name,email,phone,company,country,lifecycle_stage,assigned_team,priority,lead_score,routing_reason,suppressed,business_as_of_date
+L0007,Nina,Fox,nina.fox@north-works-54.example.com,,North Works 54,India,Dormant Lead,Reactivation,P3,10,No valid activity within 90 days; last activity: 2026-03-04.,False,2026-11-16
+L0014,Kabir,Khan,kabir.khan@cedar-labs-94.example.com,,Cedar Labs 94,UAE,Dormant Lead,Reactivation,P3,10,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0067,Maya,Smith,maya.smith@cedar-foods-49.example.com,2575551154,Cedar Foods 49,United States,Dormant Lead,Reactivation,P3,10,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0101,Arjun,Roy,arjun.roy@pioneer-mobility-87.example.com,3235558357,Pioneer Mobility 87,United States,Dormant Lead,Reactivation,P3,10,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0127,Arjun,Khan,arjun.khan@orbit-labs-23.example.com,,Orbit Labs 23,United States,Dormant Lead,Reactivation,P3,10,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0128,Ethan,Kapoor,ethan.kapoor@apex-foods-61.example.com,+919816232730,Apex Foods 61,United States,Dormant Lead,Reactivation,P3,10,No valid activity within 90 days; last activity: 2025-12-28.,False,2026-11-16
+L0149,Ethan,Kapoor,ethan.kapoor@orbit-studio-20.example.com,,Orbit Studio 20,India,Dormant Lead,Reactivation,P3,10,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0164,Olivia,Khan,olivia.khan@cedar-foods-42.example.com,3835558433,Cedar Foods 42,United States,Dormant Lead,Reactivation,P3,10,No valid activity within 90 days; last activity: 2026-05-07.,False,2026-11-16
+L0167,Hana,Roy,hana.roy@pioneer-labs-59.example.com,,Pioneer Labs 59,India,Dormant Lead,Reactivation,P3,10,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0238,Emma,Das,emma.das@pioneer-finance-4.example.com,+919829539994,Pioneer Finance 4,United Kingdom,Dormant Lead,Reactivation,P3,10,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0002,Priya,Fox,priya.fox@summit-finance-27.example.com,+919877834855,Summit Finance 27,United States,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0024,Priya,Sharma,priya.sharma@blue-finance-8.example.com,5835558056,Blue Finance 8,UAE,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0027,Lucas,Nguyen,lucas.nguyen@nova-works-38.example.com,6795552233,Nova Works 38,United Kingdom,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0042,Chloe,Mehta,chloe.mehta@north-mobility-95.example.com,,North Mobility 95,United Kingdom,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0086,Lucas,Garcia,lucas.garcia@blue-finance-55.example.com,+919880310522,Blue Finance 55,United States,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0115,Sofia,Walker,sofia.walker@blue-health-52.example.com,+919814809280,Blue Health 52,UAE,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: 2025-11-18.,False,2026-11-16
+L0171,Maya,Kapoor,maya.kapoor@nova-mobility-93.example.com,7485551306,Nova Mobility 93,United States,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: 2025-12-29.,False,2026-11-16
+L0188,Liam,Brown,liam.brown@cedar-finance-95.example.com,3235559943,Cedar Finance 95,India,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0193,Isha,Roy,isha.roy@pioneer-retail-12.example.com,,Pioneer Retail 12,India,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0194,Zara,Roy,zara.roy@bright-mobility-1.example.com,+919815935671,Bright Mobility 1,United Kingdom,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: 2026-07-03.,False,2026-11-16
+L0198,Dev,Kapoor,dev.kapoor@pioneer-works-59.example.com,3355556021,Pioneer Works 59,United Kingdom,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0208,Chloe,Sharma,chloe.sharma@north-labs-96.example.com,5565556770,North Labs 96,UAE,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0225,Emma,Garcia,emma.garcia@orbit-logistics-57.example.com,,Orbit Logistics 57,India,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0231,Hana,Walker,hana.walker@nova-mobility-79.example.com,5095552435,Nova Mobility 79,India,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0236,Sofia,Brown,sofia.brown@apex-labs-94.example.com,,Apex Labs 94,India,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0237,Emma,Sharma,emma.sharma@summit-works-44.example.com,,Summit Works 44,United States,Dormant Lead,Reactivation,P3,6,No valid activity within 90 days; last activity: 2025-12-06.,False,2026-11-16
+L0004,Omar,Costa,omar.costa@summit-systems-21.example.com,2395558711,Summit Systems 21,United States,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0011,Liam,Costa,liam.costa@bright-works-24.example.com,5885556363,Bright Works 24,United Kingdom,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0043,Maya,Iyer,maya.iyer@summit-logistics-26.example.com,,Summit Logistics 26,United Kingdom,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0054,Emma,Kapoor,emma.kapoor@zen-works-95.example.com,,Zen Works 95,Germany,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: 2026-02-24.,False,2026-11-16
+L0077,Omar,Das,omar.das@zen-logistics-46.example.com,,Zen Logistics 46,United Kingdom,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: 2026-04-15.,False,2026-11-16
+L0137,Isha,Brown,isha.brown@orbit-retail-31.example.com,4115554755,Orbit Retail 31,United States,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0146,Kabir,Mehta,kabir.mehta@blue-retail-59.example.com,,Blue Retail 59,United States,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0155,Lucas,Costa,lucas.costa@apex-mobility-12.example.com,,Apex Mobility 12,UAE,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0159,Hana,Mehta,hana.mehta@cedar-retail-74.example.com,,Cedar Retail 74,India,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0202,Emma,Costa,emma.costa@bright-mobility-77.example.com,,Bright Mobility 77,United States,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: 2026-02-20.,False,2026-11-16
+L0206,Sofia,Costa,sofia.costa@orbit-health-15.example.com,,Orbit Health 15,United Kingdom,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0235,Olivia,Rossi,olivia.rossi@bright-studio-78.example.com,+919816767531,Bright Studio 78,UAE,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L8500,Bad,Email0,,,Test Co,India,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L8501,Bad,Email1,,,Test Co,India,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L8502,Bad,Email2,,,Test Co,India,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L8503,Bad,Email3,,,Test Co,India,Dormant Lead,Reactivation,P3,3,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0028,Kabir,Singh,kabir.singh@nova-mobility-49.example.com,,Nova Mobility 49,United States,Dormant Lead,Reactivation,P3,0,No valid activity within 90 days; last activity: no recorded activity.,False,2026-11-16
+L0084,Noah,Lee,noah.lee@zen-foods-47.example.com,+919833188838,Zen Foods 47,India,Dormant Lead,Reactivation,P3,0,No valid activity within 90 days; last activity: 2025-12-18.,False,2026-11-16

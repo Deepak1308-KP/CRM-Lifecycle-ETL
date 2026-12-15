@@ -1,0 +1,106 @@
+{
+  "source_leads": 259,
+  "canonical_leads": 259,
+  "authorized_lead_merges": 0,
+  "scored_leads": 259,
+  "routed_leads": 259,
+  "children": {
+    "activities.csv": {
+      "source_rows": 963,
+      "valid_rows": 951,
+      "duplicate_rows": 6,
+      "orphan_rows": 6,
+      "reconciled": 963
+    },
+    "opportunities.csv": {
+      "source_rows": 99,
+      "valid_rows": 99,
+      "duplicate_rows": 0,
+      "orphan_rows": 0,
+      "reconciled": 99
+    },
+    "orders.csv": {
+      "source_rows": 68,
+      "valid_rows": 66,
+      "duplicate_rows": 0,
+      "orphan_rows": 2,
+      "reconciled": 68
+    },
+    "tickets.csv": {
+      "source_rows": 82,
+      "valid_rows": 81,
+      "duplicate_rows": 0,
+      "orphan_rows": 1,
+      "reconciled": 82
+    }
+  },
+  "orphan_rows": 9,
+  "field_reject_rows": 70,
+  "orphan_quarantine_rows": 9,
+  "combined_rejection_rate": 0.053705,
+  "queue_records_reconciled": 259,
+  "queue_counts": {
+    "inside_sales.csv": 45,
+    "enterprise_sales.csv": 4,
+    "customer_success_onboarding.csv": 15,
+    "service.csv": 7,
+    "renewals.csv": 9,
+    "win_back.csv": 8,
+    "account_management.csv": 16,
+    "marketing_nurture.csv": 99,
+    "reactivation.csv": 44
+  },
+  "suppressed_leads": 12,
+  "rejects_exported": 79,
+  "routing": {
+    "total_canonical_leads": 259,
+    "total_routed_leads": 259,
+    "leads_per_lifecycle_stage": {
+      "Active Customer": 16,
+      "Churned / Lost": 8,
+      "Customer Onboarding": 15,
+      "Dormant Lead": 44,
+      "Enterprise Opportunity": 4,
+      "New Lead / MQL": 111,
+      "Renewal Due": 9,
+      "SQL": 45,
+      "Support Escalation": 7
+    },
+    "leads_per_team": {
+      "Account Management": 16,
+      "Customer Success (Onboarding)": 15,
+      "Enterprise Sales": 4,
+      "Inside Sales": 45,
+      "Marketing Nurture": 111,
+      "Reactivation": 44,
+      "Renewals": 9,
+      "Service": 7,
+      "Win-back": 8
+    },
+    "leads_per_priority": {
+      "P0": 7,
+      "P1": 73,
+      "P2": 24,
+      "P3": 155
+    },
+    "suppressed_lead_count": 12,
+    "unassigned_lead_count": 0,
+    "duplicate_routing_count": 0,
+    "review_required_count": 15
+  },
+  "scores": {
+    "total_scored_leads": 259,
+    "score_band_counts": {
+      "Low": 191,
+      "Medium": 66,
+      "High": 2
+    },
+    "average_score": 18.606177606177607,
+    "missing_signal_counts": {
+      "activity": 65,
+      "opportunity": 236,
+      "company_size": 18,
+      "order": 197
+    }
+  }
+}

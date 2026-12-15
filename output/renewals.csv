@@ -1,0 +1,10 @@
+lead_id,first_name,last_name,email,phone,company,country,lifecycle_stage,assigned_team,priority,lead_score,routing_reason,suppressed,business_as_of_date
+L0031,Chloe,Kapoor,chloe.kapoor@zen-health-58.example.com,,Zen Health 58,India,Renewal Due,Renewals,P1,32,Contract on order O00010 ends 2027-01-03 (48 days); renewal outreach is due.,False,2026-11-16
+L0093,Kabir,Patel,kabir.patel@bright-mobility-56.example.com,,Bright Mobility 56,India,Renewal Due,Renewals,P1,21,Contract on order O00028 ends 2026-11-23 (7 days); renewal outreach is due.,False,2026-11-16
+L0174,Omar,Rossi,omar.rossi@bright-systems-74.example.com,,Bright Systems 74,India,Renewal Due,Renewals,P1,20,Contract on order O00052 ends 2026-11-27 (11 days); renewal outreach is due.,False,2026-11-16
+L0121,Omar,Singh,omar.singh@nova-retail-97.example.com,+919881202356,Nova Retail 97,United States,Renewal Due,Renewals,P1,19,Contract on order O00038 ends 2026-11-23 (7 days); renewal outreach is due.,False,2026-11-16
+L0138,Hana,Sharma,hana.sharma@pioneer-logistics-62.example.com,,Pioneer Logistics 62,United States,Renewal Due,Renewals,P1,18,Contract on order O00043 ends 2026-11-24 (8 days); renewal outreach is due.,False,2026-11-16
+L0066,Zara,Smith,zara.smith@bright-logistics-28.example.com,,Bright Logistics 28,India,Renewal Due,Renewals,P1,16,Contract on order O00024 ends 2026-11-22 (6 days); renewal outreach is due.,False,2026-11-16
+L0212,Lucas,Silva,lucas.silva@apex-studio-70.example.com,,Apex Studio 70,United Kingdom,Renewal Due,Renewals,P1,16,Contract on order O00060 ends 2026-12-26 (40 days); renewal outreach is due.,False,2026-11-16
+L0019,Lucas,Khan,lucas.khan@north-logistics-22.example.com,,North Logistics 22,United States,Renewal Due,Renewals,P1,14,Contract on order O00005 ends 2026-12-25 (39 days); renewal outreach is due.,False,2026-11-16
+L0021,Aarav,Silva,aarav.silva@orbit-foods-7.example.com,,Orbit Foods 7,United States,Renewal Due,Renewals,P1,12,Contract on order O00006 ends 2027-01-04 (49 days); renewal outreach is due.,False,2026-11-16

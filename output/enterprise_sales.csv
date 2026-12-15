@@ -1,0 +1,5 @@
+lead_id,first_name,last_name,email,phone,company,country,lifecycle_stage,assigned_team,priority,lead_score,routing_reason,suppressed,business_as_of_date
+L0063,Olivia,Roy,olivia.roy@bright-foods-72.example.com,,Bright Foods 72,India,Enterprise Opportunity,Enterprise Sales,P1,60,Open Qualification opportunity P00029 valued at 30000.0 for an enterprise-size account.,False,2026-11-16
+L0223,Hana,Das,hana.das@summit-finance-75.example.com,2105558682,Summit Finance 75,United Kingdom,Enterprise Opportunity,Enterprise Sales,P1,54,Open Proposal opportunity P00092 valued at 48000.0 for an enterprise-size account.,False,2026-11-16
+L0226,Isha,Kapoor,isha.kapoor@nova-mobility-85.example.com,7975551067,Nova Mobility 85,United States,Enterprise Opportunity,Enterprise Sales,P1,54,Open Negotiation opportunity P00094 valued at 30000.0 for an enterprise-size account.,False,2026-11-16
+L0217,Aarav,Mehta,aarav.mehta@nova-works-63.example.com,6325551606,Nova Works 63,India,Enterprise Opportunity,Enterprise Sales,P1,48,Open Qualification opportunity P00089 valued at 48000.0 for an enterprise-size account.,False,2026-11-16

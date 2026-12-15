@@ -1,0 +1,80 @@
+source_file,source_record_id,field_name,original_value,rejection_reason
+leads.csv,L0006,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0007,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0008,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0010,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0014,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0015,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0019,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0021,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0023,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0026,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0028,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0037,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0039,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0040,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0043,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0044,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0045,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0048,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0059,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0062,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0066,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0071,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0074,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0077,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0082,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0088,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0091,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0093,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0096,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0100,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0102,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0109,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0113,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0114,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0118,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0122,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0127,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0129,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0135,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0146,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0151,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0154,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0157,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0159,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0170,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0178,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0182,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0183,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0187,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0191,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0193,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0195,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0200,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0202,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0207,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0211,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0212,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0215,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0220,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0222,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0224,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0225,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0227,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0228,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0234,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L0236,phone,12345,Phone has fewer than 7 digits and is unusable
+leads.csv,L8500,email,john.doe@@mail.com,Invalid email format
+leads.csv,L8501,email,no-at-sign.com,Invalid email format
+leads.csv,L8502,email,a@b,Invalid email format
+leads.csv,L8503,email,x y@z.com,Invalid email format
+activities.csv,A00948,lead_id,L7771,Child lead_id does not resolve to a valid canonical lead
+activities.csv,A00949,lead_id,L7772,Child lead_id does not resolve to a valid canonical lead
+activities.csv,A00950,lead_id,L7773,Child lead_id does not resolve to a valid canonical lead
+activities.csv,A00951,lead_id,L7774,Child lead_id does not resolve to a valid canonical lead
+activities.csv,A00952,lead_id,L7775,Child lead_id does not resolve to a valid canonical lead
+activities.csv,A00953,lead_id,L7776,Child lead_id does not resolve to a valid canonical lead
+orders.csv,O00067,lead_id,L7771,Child lead_id does not resolve to a valid canonical lead
+orders.csv,O00068,lead_id,L7772,Child lead_id does not resolve to a valid canonical lead
+tickets.csv,T00082,lead_id,L7773,Child lead_id does not resolve to a valid canonical lead

@@ -1,0 +1,9 @@
+lead_id,first_name,last_name,email,phone,company,country,lifecycle_stage,assigned_team,priority,lead_score,routing_reason,suppressed,business_as_of_date
+L0025,Zara,Walker,zara.walker@zen-labs-30.example.com,,Zen Labs 30,United States,Churned / Lost,Win-back,P2,10,Lead is marked Lost; consider win-back.,False,2026-11-16
+L0061,Emma,Singh,emma.singh@cedar-works-49.example.com,8995559835,Cedar Works 49,India,Churned / Lost,Win-back,P2,6,Lead is marked Lost; consider win-back.,False,2026-11-16
+L0183,Emma,Fox,emma.fox@nova-finance-35.example.com,,Nova Finance 35,United States,Churned / Lost,Win-back,P2,6,Lead is marked Lost; consider win-back.,False,2026-11-16
+L0221,Noah,Rossi,noah.rossi@bright-mobility-42.example.com,,Bright Mobility 42,UAE,Churned / Lost,Win-back,P2,6,Lead is marked Lost; consider win-back.,False,2026-11-16
+L9001,Hana,Patel,hana.patel@bright-works-57.example.com,,Bright Works 57,Germany,Churned / Lost,Win-back,P2,6,Lead is marked Lost; consider win-back.,False,2026-11-16
+L0072,Hana,Fox,hana.fox@summit-works-14.example.com,,Summit Works 14,United States,Churned / Lost,Win-back,P2,3,Lead is marked Lost; consider win-back.,False,2026-11-16
+L0110,Maya,Garcia,maya.garcia@blue-logistics-89.example.com,+919865938669,Blue Logistics 89,India,Churned / Lost,Win-back,P2,3,Lead is marked Lost; consider win-back.,False,2026-11-16
+L0134,Hana,Patel,hana.patel@bright-works-57.example.com,,Bright Works 57,Germany,Churned / Lost,Win-back,P2,3,Lead is marked Lost; consider win-back.,False,2026-11-16
