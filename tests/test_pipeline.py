@@ -44,6 +44,12 @@ class EngineStub:
     dialect = type("Dialect", (), {"name": "mysql", "driver": "pymysql"})()
 
 
+@pytest.fixture(autouse=True)
+def mock_mysql_advisory_lock(monkeypatch):
+    monkeypatch.setattr(pipeline, "_acquire_pipeline_lock", lambda engine: object())
+    monkeypatch.setattr(pipeline, "_release_pipeline_lock", lambda connection: None)
+
+
 def test_full_pipeline_stage_order_and_rerun_snapshot_keys(monkeypatch, tmp_path):
     monkeypatch.setattr(pipeline, "verify_connection", lambda engine: None)
     monkeypatch.setattr(pipeline, "_previous_successful_counts", lambda engine: None)
@@ -155,3 +161,32 @@ def test_rejection_rate_threshold_is_enforced():
     assert pipeline.validate_rejection_rate(1, 10, .2) == .1
     with pytest.raises(ValueError, match="reject/orphan rate"):
         pipeline.validate_rejection_rate(3, 10, .2)
+
+
+def test_mysql_advisory_lock_rejects_a_concurrent_pipeline(monkeypatch):
+    monkeypatch.undo()
+    class Result:
+        def __init__(self, value): self.value = value
+        def scalar(self): return self.value
+
+    class Connection:
+        def __init__(self, value): self.value = value; self.closed = False; self.commits = 0
+        def execute(self, *args, **kwargs): return Result(self.value)
+        def commit(self): self.commits += 1
+        def close(self): self.closed = True
+
+    class Engine:
+        dialect = type("Dialect", (), {"name": "mysql", "driver": "pymysql"})()
+        def __init__(self, value): self.connection = Connection(value)
+        def connect(self): return self.connection
+
+    acquired_engine = Engine(1)
+    held = pipeline._acquire_pipeline_lock(acquired_engine)
+    assert held is acquired_engine.connection
+    pipeline._release_pipeline_lock(held)
+    assert held.closed
+
+    competing = Engine(0)
+    with pytest.raises(pipeline.PipelineAlreadyRunning):
+        pipeline._acquire_pipeline_lock(competing)
+    assert competing.connection.closed

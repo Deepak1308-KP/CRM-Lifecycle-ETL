@@ -1,0 +1,7 @@
+# Install the shared ETL dependencies so the Admin trigger uses src.pipeline.
+-r ../requirements.txt
+Django==5.2.20
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+PyMySQL==1.2.4
+python-dotenv==1.2.4

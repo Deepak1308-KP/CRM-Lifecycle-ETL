@@ -65,6 +65,8 @@ Only introduce a new version after reviewing and documenting the corresponding r
 
 The pipeline emits stage start/success/failure and duration records to `logs/pipeline.log`. `logs/pipeline_runs.jsonl` contains one final JSON record per invocation with run ID, start/end timestamps, duration, source/output/loaded/rejected counts, status, and failed stage. Generated queue counts and reconciliation are also in `output/pipeline_reconciliation.json`.
 
+The Django Admin ETL trigger invokes the same `src.pipeline.run_pipeline` implementation. The trigger is a synchronous API request and is protected by Admin role authorization. Both the CLI and API acquire the MySQL advisory lock `crm_lifecycle_etl_pipeline` for the run; a concurrent invocation is rejected and recorded as failed instead of overlapping a warehouse load. The Admin UI reads the same ETL run table and the sanitized tail of `logs/pipeline.log`.
+
 Inspect recent MySQL runs with:
 
 ```sql
@@ -89,7 +91,7 @@ Successful-run monitoring should verify:
 ## 5. Safe reruns and history
 
 1. Save the failed run ID, status, failing stage, and error text from the JSONL or `etl_runs`.
-2. Correct the input delivery, MySQL availability/permissions, or approved quality threshold issue. Do not edit raw data in place as a recovery shortcut; ask for a corrected extract when the source is wrong.
+2. Correct the input delivery, MySQL availability/permissions, or approved quality threshold issue. Do not edit raw data in place as a recovery shortcut; ask for a corrected extract when the source is wrong. If a concurrent-run rejection occurs, wait for the active invocation to finish and confirm its final run status before retrying.
 3. Run the exact same business date and routing/scoring versions after correction. The database upserts source/fact rows and the same date/version classification key, so it does not create duplicate facts or duplicate same-snapshot scores/routes. Each attempt has its own `etl_runs.run_id`.
 4. Verify a new `SUCCESS` run and repeat the count/reconciliation checks before relying on the CSV queues.
 

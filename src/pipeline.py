@@ -44,6 +44,41 @@ class PipelineFailure(RuntimeError):
         super().__init__(f"Pipeline run {run_id} failed during {stage}: {detail}")
 
 
+class PipelineAlreadyRunning(RuntimeError):
+    """Raised when another ETL invocation holds the warehouse advisory lock."""
+
+
+PIPELINE_LOCK_NAME = "crm_lifecycle_etl_pipeline"
+
+
+def _acquire_pipeline_lock(engine: Engine):
+    """Hold a MySQL named lock for the complete CLI or API pipeline invocation."""
+    connection = engine.connect()
+    try:
+        acquired = connection.execute(
+            text("SELECT GET_LOCK(:lock_name, 0)"), {"lock_name": PIPELINE_LOCK_NAME}
+        ).scalar()
+        if acquired != 1:
+            raise PipelineAlreadyRunning("An ETL pipeline run is already running")
+        connection.commit()
+        return connection
+    except Exception:
+        connection.close()
+        raise
+
+
+def _release_pipeline_lock(connection) -> None:
+    if connection is None:
+        return
+    try:
+        connection.execute(
+            text("SELECT RELEASE_LOCK(:lock_name)"), {"lock_name": PIPELINE_LOCK_NAME}
+        )
+        connection.commit()
+    finally:
+        connection.close()
+
+
 def configure_logging(project_root: Path = PROJECT_ROOT) -> Path:
     log_dir = project_root / "logs"
     log_dir.mkdir(parents=True, exist_ok=True)
@@ -224,11 +259,13 @@ def run_pipeline(
     loaded = False
     load_started = False
     source_counts: dict[str, int] | None = None
+    lock_connection = None
     try:
         with _stage("configuration_and_connectivity", stages):
             if db_engine is None:
                 db_engine = create_mysql_engine(effective)
             verify_connection(db_engine)
+            lock_connection = _acquire_pipeline_lock(db_engine)
         active_stage = "extract_and_input_guardrails"
         with _stage(active_stage, stages):
             raw = extract_all(data_dir)
@@ -402,5 +439,10 @@ def run_pipeline(
         LOGGER.exception("pipeline_run=%s status=FAILED stage=%s", run_id, active_stage)
         raise PipelineFailure(run_id, active_stage, f"{type(exc).__name__}: {exc}") from exc
     finally:
+        if lock_connection is not None:
+            try:
+                _release_pipeline_lock(lock_connection)
+            except Exception:
+                LOGGER.exception("Could not cleanly release ETL advisory lock")
         if own_engine and db_engine is not None:
             db_engine.dispose()
